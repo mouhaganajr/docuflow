@@ -1,0 +1,13 @@
+# Fichiers ignores
+target/
+*.class
+*.log
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+node_modules/
+.next/
+.env
+*.properties
